@@ -1,0 +1,186 @@
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* Header styles */
+        header {
+            background-color: #1F2937;
+            color: #F9FAF8;
+            padding: 20px 15%;
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 100px;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .header-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .header-links a {
+            text-decoration: none;
+            color: #E5E7EB;
+            font-size: 18px;
+        }
+        
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+            margin-bottom: 100px;
+        }
+        
+        .hero-left {
+            flex: 1;
+        }
+        
+        .hero-main-text {
+            font-size: 48px;
+            font-weight: 900;
+            color: #F9FAF8;
+            margin-bottom: 10px;
+        }
+        
+        .hero-secondary-text {
+            font-size: 18px;
+            color: #E5E7EB;
+            margin-bottom: 15px;
+        }
+        
+        .sign-up-btn {
+            background-color: #3882F6;
+            color: white;
+            border: none;
+            padding: 8px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        .hero-right {
+            flex: 1;
+            background-color: #6d747d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #E5E7EB;
+        }
+        
+        /* Information section */
+        .information {
+            padding: 50px 20%;
+            text-align: center;
+        }
+        
+        .info-header {
+            font-size: 36px;
+            font-weight: 900;
+            color: #1F2937;
+            margin-bottom: 50px;
+        }
+        
+        .info-cards {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 100px;
+        }
+        
+        .card {
+            width: 150px;
+        }
+        
+        .card-box {
+            height: 150px;
+            border: 4px solid #3882F6;
+            border-radius: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .card-text {
+            color: #4b5563;
+        }
+        
+        /* Quote section */
+        .quote-section {
+            background-color: #E5E7EB;
+            padding: 100px 25%;
+        }
+        
+        .quote-text {
+            font-size: 36px;
+            font-weight: 300;
+            font-style: italic;
+            color: #1F2937;
+            margin-bottom: 20px;
+        }
+        
+        .quote-author {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: right;
+            color: #1F2937;
+        }
+        
+        /* Call to action section */
+        .cta-section {
+            padding: 100px 15%;
+        }
+        
+        .cta-container {
+            background-color: #3882F6;
+            border-radius: 10px;
+            padding: 50px 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .cta-text {
+            color: #F9FAF8;
+        }
+        
+        .cta-header {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .cta-btn {
+            background-color: #3882F6;
+            color: white;
+            border: 2px solid white;
+            padding: 8px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1F2937;
+            color: #E5E7EB;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: auto;
+        }
